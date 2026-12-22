@@ -1,9 +1,9 @@
 <div align="center">
   <a href="https://shrenio.com">
     <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="./assets/banner-dark.svg" />
-      <source media="(prefers-color-scheme: light)" srcset="./assets/banner-light.svg" />
-      <img alt="Shrenio — Unified digital infrastructure" src="./assets/banner-dark.svg" width="100%" />
+      <source media="(prefers-color-scheme: dark)" srcset="./assets/banner-dark.png" />
+      <source media="(prefers-color-scheme: light)" srcset="./assets/banner-light.png" />
+      <img alt="Shrenio — Unified digital infrastructure" src="./assets/banner-dark.png" width="100%" />
     </picture>
   </a>
 
@@ -11,13 +11,13 @@
 
   <p align="center">
     <a href="https://shrenio.com">
-      <img src="https://img.shields.io/badge/Website-shrenio.com-0F172A?style=flat-square&logo=googlechrome&logoColor=white" alt="Website" />
+      <img src="https://img.shields.io/badge/Website-shrenio.com-14142B?style=flat-square&logo=googlechrome&logoColor=white" alt="Website" />
     </a>
     <a href="mailto:hello@shrenio.com">
-      <img src="https://img.shields.io/badge/Contact-hello%40shrenio.com-2563EB?style=flat-square&logo=gmail&logoColor=white" alt="Email" />
+      <img src="https://img.shields.io/badge/Contact-hello%40shrenio.com-7C3AED?style=flat-square&logo=gmail&logoColor=white" alt="Email" />
     </a>
     <a href="https://linkedin.com/company/shrenio">
-      <img src="https://img.shields.io/badge/LinkedIn-Shrenio-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" />
+      <img src="https://img.shields.io/badge/LinkedIn-Shrenio-6D28D9?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" />
     </a>
   </p>
 
